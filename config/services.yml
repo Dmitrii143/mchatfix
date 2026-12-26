@@ -1,0 +1,8 @@
+services:
+    mirtayna.mchatfix.listener:
+        class: mirtayna\mchatfix\event\main_listener
+        arguments:
+            - '@template'
+            - '@user'
+        tags:
+            - { name: event.listener }
