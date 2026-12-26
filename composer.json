@@ -1,0 +1,25 @@
+{
+	"name": "mirtayna/mchatfix",
+	"type": "phpbb-extension",
+	"description": "mChat companion: noindex для страниц чата, скрытие сообщений чата для гостей и роботов",
+	"homepage": "https://mirtayna.ru",
+	"version": "1.0.0",
+	"time": "2026-12-24",
+	"license": "GPL-2.0-only",
+	"authors": [
+		{
+			"name": "Дмитрий",
+			"homepage": "https://mirtayna.ru",
+			"role": "Author"
+		}
+	],
+	"require": {
+		"php": ">=7.1.3"
+	},
+	"extra": {
+		"display-name": "mChat Fix (mirtayna)",
+		"soft-require": {
+			"phpbb/phpbb": ">=3.3.0"
+		}
+	}
+}
